@@ -1,5 +1,7 @@
 # 🍔 JGK-Sabores
 
+🔗 **Acesse o site:** https://jgk-sabores.vercel.app
+
 > Plataforma web para pedidos de comidas vendidas dentro da escola.
 
 ![Status](https://img.shields.io/badge/status-em_desenvolvimento-yellow)
