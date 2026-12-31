@@ -1,67 +1,49 @@
-# 🍔 JGK-Sabores
+<div align="center">
 
-🔗 **Acesse o site:** https://jgk-sabores.vercel.app
+# 🍔 JGK Sabores (primeira versão)
 
-> Plataforma web para pedidos de comidas vendidas dentro da escola.
+**O começo do site de pedidos da escola.**
 
-![Status](https://img.shields.io/badge/status-em_desenvolvimento-yellow)
-![License](https://img.shields.io/badge/license-MIT-blue)
-![Made with](https://img.shields.io/badge/made%20with-HTML%2C%20CSS%20e%20JS-orange)
+Versão antiga, guardada como histórico.
 
----
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## 🎯 Visão Geral
+<img src="docs/images/capa.webp" alt="Página inicial da primeira versão do JGK Sabores" width="100%">
 
-O **JGK-Sabores** é uma plataforma web desenvolvida para que alunos, professores e funcionários possam visualizar e comprar comidas vendidas dentro da escola.  
-A proposta é **simplificar o processo de pedido**, **reduzir filas** e tornar a experiência mais moderna e eficiente.
+</div>
 
----
+## Sumário
 
-## ⚙️ Funcionalidades Principais
+- [Sobre o projeto](#sobre-o-projeto)
+- [Como rodar no seu computador](#como-rodar-no-seu-computador)
+- [Estrutura de pastas](#estrutura-de-pastas)
+- [Autor](#autor)
 
-- 🍕 Listagem de produtos (comidas e lanches) disponíveis para compra  
-- 🧃 Interface amigável e intuitiva com imagens, descrições e preços  
-- 🛒 Sistema de pedidos ou indicações de interesse (dependendo da implementação)  
-- 🎓 Foco em **usabilidade e praticidade para o ambiente escolar**
+## Sobre o projeto
 
----
+> A versão atual está em [JGK_SABORES](https://github.com/gabrielermogenes/JGK_SABORES), no ar em [jgk-sabores.vercel.app](https://jgk-sabores.vercel.app).
 
-## 🧩 Tecnologias Utilizadas
+Esta foi a primeira versão da página de pedidos de doces e salgados vendidos na escola.
 
-| Tecnologia | Função |
-|-------------|--------|
-| **HTML5** | Estrutura do site |
-| **CSS3** | Estilização e layout |
-| **JavaScript** | Interatividade e dinamismo |
+## Como rodar no seu computador
 
-📊 **Estatísticas do projeto:**  
-> CSS (~50%) • HTML (~41.7%) • JavaScript (~7.9%)
+```bash
+git clone https://github.com/gabrielermogenes/JGK-Sabores.git
+cd JGK-Sabores
+```
 
----
+Abra o `index.html` com um servidor local (extensão **Live Server** do VS Code, `npx serve` ou `python -m http.server 5500`).
 
-## 🚀 Como Rodar o Projeto Localmente
+## Estrutura de pastas
 
-1. Clone este repositório:
-   ```bash
-   git clone https://github.com/gabrielermogenes/JGK-Sabores.git
+```
+index.html      página inicial
+Outras Pages/   cardápio, pagamento e Pix
+Style/          estilos
+```
 
-## 🖼️ Prévia 
+## Autor
 
-<img width="1917" height="895" alt="image" src="https://github.com/user-attachments/assets/e30d32f8-1ac2-4cd3-a75c-422f7ffbd3d5" />
-
-
-## 🤝 Contribuições
-
-Sinta-se à vontade para contribuir com melhorias!
-
-Faça um fork do projeto
-
-Crie uma branch:
-
-git checkout -b feature/nome-da-feature
-
----
-
-Faça commits claros e objetivos
-
-Envie um Pull Request
+Feito por **Gabriel Ermogenes**: [GitHub](https://github.com/gabrielermogenes) · [LinkedIn](https://www.linkedin.com/in/devgabrielermogenes)
